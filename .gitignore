@@ -4,3 +4,4 @@ dist/
 receipts/
 *.log
 .DS_Store
+test/*.js
